@@ -1,0 +1,9 @@
+{
+  "alpine": {
+    "title": "Alpine Linux 3.25.1 (virt ISO)",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso",
+    "sha256": "898a1dbca84095f8d154feb34c190d2e7d0c158057bf4013b41b666212d57352",
+    "size": 71303168,
+    "licence": "Various free-software licences; see https://alpinelinux.org"
+  }
+}

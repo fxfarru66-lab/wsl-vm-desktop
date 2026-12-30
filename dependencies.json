@@ -1,0 +1,13 @@
+{
+  "last_verified": "2026-12-29",
+  "note": "Versions this project was tested with. None is included in the repository. Ubuntu's package manager checks package signatures.",
+  "ubuntu_packages": {
+    "qemu-system-x86": "1:8.2.2+ds-0ubuntu1.20",
+    "qemu-system-gui": "1:8.2.2+ds-0ubuntu1.20",
+    "qemu-utils": "1:8.2.2+ds-0ubuntu1.20",
+    "ovmf": "2024.02-2ubuntu0.10",
+    "python3": "3.12.3-0ubuntu2.1"
+  },
+  "platform": { "windows": "11, build 26300", "wsl": "3.0.5", "distribution": "Ubuntu 24.04.5 LTS" },
+  "guest_images": "src/guests.json"
+}
